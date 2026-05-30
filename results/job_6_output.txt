@@ -1,0 +1,17 @@
+=== Job #6 (demo_ml.py) Execution Log ===
+Assigned Worker: GSJUNEJA (127.0.0.1)
+Dispatched At: 2026-05-30 14:52:17
+------------------------------------------------------------
+
+[WORKER] Spawned execution environment. Initializing subprocess...
+=== Machine Learning Training Demo Job ===
+Generating artificial dataset (50,000 samples, 20 features)...
+Dataset ready. Train size: 40000, Test size: 10000
+Training Random Forest Classifier (100 estimators, using all CPU cores)...
+Evaluating model accuracy on test dataset...
+Model training complete! Accuracy achieved: 97.77%
+Total ML job execution time: 4.52 seconds
+
+------------------------------------------------------------
+Job successfully finished at: 2026-05-30 14:52:35
+Status: DONE

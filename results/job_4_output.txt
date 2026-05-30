@@ -1,0 +1,23 @@
+=== Job #4 (demo_heavy_ml.py) Execution Log ===
+Assigned Worker: GSJUNEJA (127.0.0.1)
+Dispatched At: 2026-05-30 14:41:44
+------------------------------------------------------------
+
+[WORKER] Spawned execution environment. Initializing subprocess...
+==================================================
+      HEAVY 15-MINUTE ML GRID SHOWCASE JOB
+==================================================
+This job is designed to simulate a sustained, real-world
+distributed ML training workload over a 15-minute cycle.
+It will pin the worker node's CPU usage to demonstrate
+load spikes and parallel performance tracking.
+--------------------------------------------------
+
+[STAGE 01/15] Initializing computation cycle... (6% complete)
+  Status: Fitting RandomForest models and running matrix dot products...
+[SYSTEM WARNING] Execution exceeded 60-second limit. Job terminated by watchdog.
+
+------------------------------------------------------------
+Job failed at: 2026-05-30 14:42:44
+Error Message: Job execution exceeded 60-second limit (Timeout)
+Status: FAILED

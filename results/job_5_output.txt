@@ -1,0 +1,48 @@
+=== Job #5 (demo_heavy_ml.py) Execution Log ===
+Assigned Worker: GSJUNEJA (127.0.0.1)
+Dispatched At: 2026-05-30 14:44:32
+------------------------------------------------------------
+
+[WORKER] Spawned execution environment. Initializing subprocess...
+==================================================
+      HEAVY 15-MINUTE ML GRID SHOWCASE JOB
+==================================================
+This job is designed to simulate a sustained, real-world
+distributed ML training workload over a 15-minute cycle.
+It will pin the worker node's CPU usage to demonstrate
+load spikes and parallel performance tracking.
+--------------------------------------------------
+
+[STAGE 01/15] Initializing computation cycle... (6% complete)
+  Status: Fitting RandomForest models and running matrix dot products...
+  Result: Completed 104 computation rounds in 60.14 seconds.
+  Telemetry: CPU spiked. Elapsed elapsed time: 1.00 minutes.
+--------------------------------------------------
+[STAGE 02/15] Initializing computation cycle... (13% complete)
+  Status: Fitting RandomForest models and running matrix dot products...
+  Result: Completed 115 computation rounds in 60.28 seconds.
+  Telemetry: CPU spiked. Elapsed elapsed time: 2.01 minutes.
+--------------------------------------------------
+[STAGE 03/15] Initializing computation cycle... (20% complete)
+  Status: Fitting RandomForest models and running matrix dot products...
+  Result: Completed 121 computation rounds in 60.48 seconds.
+  Telemetry: CPU spiked. Elapsed elapsed time: 3.02 minutes.
+--------------------------------------------------
+[STAGE 04/15] Initializing computation cycle... (26% complete)
+  Status: Fitting RandomForest models and running matrix dot products...
+  Result: Completed 31 computation rounds in 62.51 seconds.
+  Telemetry: CPU spiked. Elapsed elapsed time: 4.06 minutes.
+--------------------------------------------------
+[STAGE 05/15] Initializing computation cycle... (33% complete)
+  Status: Fitting RandomForest models and running matrix dot products...
+  Result: Completed 26 computation rounds in 61.30 seconds.
+  Telemetry: CPU spiked. Elapsed elapsed time: 5.08 minutes.
+--------------------------------------------------
+[STAGE 06/15] Initializing computation cycle... (40% complete)
+  Status: Fitting RandomForest models and running matrix dot products...
+  Result: Completed 59 computation rounds in 62.41 seconds.
+  Telemetry: CPU spiked. Elapsed elapsed time: 6.12 minutes.
+--------------------------------------------------
+  Status: Fitting RandomForest models and running matrix dot products...
+
+[SYSTEM ERROR] Worker connection dropped. Job aborted.
